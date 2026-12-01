@@ -14,15 +14,15 @@ x install prime-agent
 
 ## 代码洞察
 
-合计: **677,987** 行代码（覆盖前 5 种语言、共 **1564** 个文件）。
+合计: **680,716** 行代码（覆盖前 5 种语言、共 **1566** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 584,729 | 26,776 | 34,184 | 1395 |
-| Python | 49,816 | 4,128 | 5,588 | 138 |
+| Rust | 587,419 | 26,962 | 34,344 | 1397 |
+| Python | 49,848 | 4,136 | 5,591 | 138 |
 | Json | 35,370 | 0 | 12 | 24 |
 | JavaScript | 2,957 | 98 | 208 | 4 |
-| Sh | 2,168 | 1,246 | 90 | 3 |
+| Sh | 2,174 | 1,249 | 90 | 3 |
 
 ## 源代码
 
@@ -31,50 +31,50 @@ x install prime-agent
 
 ## 发布
 
-- **最新版本**: `v0.10.5` (2026-11-18)
-- **最近提交**: 2026-11-30
+- **最新版本**: `v0.10.7` (2026-12-01)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 17 个
 
 ## 流行度
 
-- **Star**: 22,961 · **Fork**: 2,538 · **开放 issue**: 465 · **贡献者**: 35
+- **Star**: 22,974 · **Fork**: 2,540 · **开放 issue**: 466 · **贡献者**: 35
 
 ## 累计统计
 
-- **发布数**: 63 · **已合并 PR**: 2011 · **开放 PR**: 63 · **已关闭 issue**: 457 · **开放 issue**: 8 · **提交数**: 5461
+- **发布数**: 68 · **已合并 PR**: 2031 · **开放 PR**: 69 · **已关闭 issue**: 458 · **开放 issue**: 8 · **提交数**: 5481
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 3 | 194 | 60 | 19 | 0 | 0 |
-| last60d | 2026-10-01 | 9 | 484 | 63 | 78 | 4 | 0 |
-| 90d | 2026-09-01 | 18 | 1360 | 63 | 124 | 7 | 0 |
-| last180d | 2026-06-03 | 57 | 1947 | 63 | 457 | 8 | 0 |
-| 360d | 2025-12-05 | 63 | 2010 | 63 | 457 | 8 | 0 |
-| last720d | 2024-12-10 | 63 | 2010 | 63 | 457 | 8 | 5461 |
+| 30d | 2026-11-01 | 8 | 213 | 66 | 17 | 0 | 236 |
+| last60d | 2026-10-02 | 13 | 490 | 69 | 78 | 1 | 469 |
+| 90d | 2026-09-02 | 21 | 1372 | 69 | 118 | 7 | 837 |
+| last180d | 2026-06-04 | 62 | 1964 | 69 | 458 | 8 | 1408 |
+| 360d | 2025-12-06 | 68 | 2030 | 69 | 458 | 8 | 4534 |
+| last720d | 2024-12-11 | 68 | 2030 | 69 | 458 | 8 | 5481 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [latest.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/latest.json) | 1.8 KiB | `other` |
-| [manifest.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/manifest.json) | 2.4 KiB | `other` |
-| [prime-agent-0.10.5-darwin-arm64.tar.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/prime-agent-0.10.5-darwin-arm64.tar.gz) | 21.5 MiB | `native/darwin/arm64` |
-| [prime-agent-0.10.5-darwin-x64.tar.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/prime-agent-0.10.5-darwin-x64.tar.gz) | 22.5 MiB | `native/darwin/x64` |
-| [prime-agent-0.10.5-linux-arm64.debug.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/prime-agent-0.10.5-linux-arm64.debug.gz) | 44.1 MiB | `native/linux/arm64` |
-| [prime-agent-0.10.5-linux-arm64.tar.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/prime-agent-0.10.5-linux-arm64.tar.gz) | 22.4 MiB | `native/linux/arm64` |
-| [prime-agent-0.10.5-linux-x64.debug.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/prime-agent-0.10.5-linux-x64.debug.gz) | 44.6 MiB | `other` |
-| [prime-agent-0.10.5-linux-x64.tar.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/prime-agent-0.10.5-linux-x64.tar.gz) | 22.3 MiB | `native/unknown` |
-| [prime-agent-0.10.5-src.tar.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/prime-agent-0.10.5-src.tar.gz) | 6.8 MiB | `native/unknown` |
-| [prime-agent-0.10.5-win32-x64.tar.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/prime-agent-0.10.5-win32-x64.tar.gz) | 21.5 MiB | `native/win/x64` |
-| [prime-agent-0.10.5.tgz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/prime-agent-0.10.5.tgz) | 10.6 MiB | `native/unknown` |
-| [sbom-spdx-0.10.5-aarch64-apple-darwin.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/sbom-spdx-0.10.5-aarch64-apple-darwin.json) | 1.2 KiB | `native/darwin/arm64` |
-| [sbom-spdx-0.10.5-aarch64-unknown-linux-gnu.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/sbom-spdx-0.10.5-aarch64-unknown-linux-gnu.json) | 1.2 KiB | `native/linux/arm64/glibc` |
-| [sbom-spdx-0.10.5-x86_64-apple-darwin.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/sbom-spdx-0.10.5-x86_64-apple-darwin.json) | 1.2 KiB | `native/darwin/x64` |
-| [sbom-spdx-0.10.5-x86_64-pc-windows-msvc.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/sbom-spdx-0.10.5-x86_64-pc-windows-msvc.json) | 2.9 KiB | `native/win/x64` |
-| [sbom-spdx-0.10.5-x86_64-unknown-linux-gnu.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/sbom-spdx-0.10.5-x86_64-unknown-linux-gnu.json) | 1.2 KiB | `native/linux/x64/glibc` |
-| [SHA256SUMS](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.5/SHA256SUMS) | 911 B | `other` |
+| [latest.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/latest.json) | 1.8 KiB | `other` |
+| [manifest.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/manifest.json) | 2.4 KiB | `other` |
+| [prime-agent-0.10.7-darwin-arm64.tar.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/prime-agent-0.10.7-darwin-arm64.tar.gz) | 21.8 MiB | `native/darwin/arm64` |
+| [prime-agent-0.10.7-darwin-x64.tar.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/prime-agent-0.10.7-darwin-x64.tar.gz) | 22.8 MiB | `native/darwin/x64` |
+| [prime-agent-0.10.7-linux-arm64.debug.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/prime-agent-0.10.7-linux-arm64.debug.gz) | 45.3 MiB | `native/linux/arm64` |
+| [prime-agent-0.10.7-linux-arm64.tar.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/prime-agent-0.10.7-linux-arm64.tar.gz) | 22.9 MiB | `native/linux/arm64` |
+| [prime-agent-0.10.7-linux-x64.debug.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/prime-agent-0.10.7-linux-x64.debug.gz) | 45.8 MiB | `other` |
+| [prime-agent-0.10.7-linux-x64.tar.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/prime-agent-0.10.7-linux-x64.tar.gz) | 22.5 MiB | `native/unknown` |
+| [prime-agent-0.10.7-src.tar.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/prime-agent-0.10.7-src.tar.gz) | 7.4 MiB | `native/unknown` |
+| [prime-agent-0.10.7-win32-x64.tar.gz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/prime-agent-0.10.7-win32-x64.tar.gz) | 21.9 MiB | `native/win/x64` |
+| [prime-agent-0.10.7.tgz](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/prime-agent-0.10.7.tgz) | 10.6 MiB | `native/unknown` |
+| [sbom-spdx-0.10.7-aarch64-apple-darwin.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/sbom-spdx-0.10.7-aarch64-apple-darwin.json) | 1.2 KiB | `native/darwin/arm64` |
+| [sbom-spdx-0.10.7-aarch64-unknown-linux-gnu.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/sbom-spdx-0.10.7-aarch64-unknown-linux-gnu.json) | 1.2 KiB | `native/linux/arm64/glibc` |
+| [sbom-spdx-0.10.7-x86_64-apple-darwin.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/sbom-spdx-0.10.7-x86_64-apple-darwin.json) | 1.2 KiB | `native/darwin/x64` |
+| [sbom-spdx-0.10.7-x86_64-pc-windows-msvc.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/sbom-spdx-0.10.7-x86_64-pc-windows-msvc.json) | 2.9 KiB | `native/win/x64` |
+| [sbom-spdx-0.10.7-x86_64-unknown-linux-gnu.json](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/sbom-spdx-0.10.7-x86_64-unknown-linux-gnu.json) | 1.2 KiB | `native/linux/x64/glibc` |
+| [SHA256SUMS](https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.7/SHA256SUMS) | 911 B | `other` |
 
 ## 改进这些数据
 
@@ -85,4 +85,4 @@ prime-agent 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:21:27Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T15:51:29Z._
