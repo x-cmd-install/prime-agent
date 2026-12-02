@@ -1,0 +1,169 @@
+about:
+  description: "A self-improving RLM agent for coding workflows and long-running autonomous tasks."
+  license: NOASSERTION
+  homepage: 
+  head: e955fba
+  archived: false
+  latestVersion: "v0.10.7"
+  latestRelease: "v0.10.7"
+  latestPrerelease: "bots-dogfood-3"
+  collectedAt: 2026-12-02T21:22:47Z
+timeline:
+  created: 2026-05-08
+  lastCommit: 2026-12-01
+  lastVersion: 2026-12-01
+  lastRelease: 2026-12-01
+  lastPrerelease: 2026-12-01
+popularity:
+  star: 22994
+  watcher: 86
+  fork: 2538
+  release: 68
+  contributor: 35
+  pullRequest: 3322
+  issue: 466
+language:
+  Rust: 26542555
+  Python: 2793313
+  Shell: 170871
+  JavaScript: 85671
+  PowerShell: 77921
+  CSS: 21911
+  Makefile: 11047
+  HTML: 4270
+  Ruby: 3493
+  Handlebars: 577
+totalBytes: 29711629
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 8
+    mergedPR: 212
+    openPR: 115
+    closedIssue: 16
+    openIssue: 0
+    commit: 236
+  last60d:
+    since: 2026-10-03
+    release: 13
+    mergedPR: 479
+    openPR: 119
+    closedIssue: 77
+    openIssue: 1
+    commit: 469
+  last90d:
+    since: 2026-09-03
+    release: 21
+    mergedPR: 1370
+    openPR: 119
+    closedIssue: 115
+    openIssue: 5
+    commit: 837
+  last180d:
+    since: 2026-06-05
+    release: 62
+    mergedPR: 1954
+    openPR: 119
+    closedIssue: 460
+    openIssue: 6
+    commit: 1408
+  last360d:
+    since: 2025-12-07
+    release: 68
+    mergedPR: 2031
+    openPR: 119
+    closedIssue: 460
+    openIssue: 6
+    commit: 4534
+  last720d:
+    since: 2024-12-12
+    release: 68
+    mergedPR: 2031
+    openPR: 119
+    closedIssue: 460
+    openIssue: 6
+    commit: 5481
+total:
+  release: 68
+  mergedPR: 2032
+  openPR: 119
+  closedIssue: 460
+  openIssue: 6
+  commit: 5481
+---
+path: /home/runner/.x-repo/github.com/PrimeIntellect-ai/prime-agent
+collectedAt: 2026-12-02T21:23:24Z
+loc:
+  Rust:
+    code: 587419
+    comments: 26962
+    blanks: 34344
+    files: 1397
+  Python:
+    code: 49848
+    comments: 4136
+    blanks: 5591
+    files: 138
+  Json:
+    code: 35370
+    comments: 0
+    blanks: 12
+    files: 24
+  JavaScript:
+    code: 2957
+    comments: 98
+    blanks: 208
+    files: 4
+  Sh:
+    code: 2174
+    comments: 1249
+    blanks: 90
+    files: 3
+  Toml:
+    code: 968
+    comments: 170
+    blanks: 122
+    files: 26
+  Css:
+    code: 867
+    comments: 0
+    blanks: 153
+    files: 1
+  PowerShell:
+    code: 835
+    comments: 495
+    blanks: 59
+    files: 3
+  Makefile:
+    code: 116
+    comments: 67
+    blanks: 26
+    files: 1
+  Html:
+    code: 98
+    comments: 0
+    blanks: 2
+    files: 2
+  Ruby:
+    code: 46
+    comments: 28
+    blanks: 9
+    files: 2
+  Handlebars:
+    code: 18
+    comments: 0
+    blanks: 5
+    files: 1
+  Markdown:
+    code: 0
+    comments: 2524
+    blanks: 784
+    files: 54
+total:
+  code: 681013
+  comments: 81244
+  blanks: 43520
+  files: 1656
+---
+
+---
