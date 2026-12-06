@@ -14,11 +14,11 @@ x install prime-agent
 
 ## Code insight
 
-Total: **694,653** lines of code across **1569** files in the top 5 languages.
+Total: **696,076** lines of code across **1569** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 598,563 | 27,243 | 34,883 | 1396 |
+| Rust | 599,986 | 27,279 | 34,952 | 1396 |
 | Python | 52,634 | 4,271 | 5,973 | 142 |
 | Json | 35,370 | 0 | 12 | 24 |
 | JavaScript | 2,957 | 98 | 208 | 4 |
@@ -32,27 +32,27 @@ Total: **694,653** lines of code across **1569** files in the top 5 languages.
 ## Release
 
 - **Latest**: `nightly` (2026-12-01)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-05
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 23,015 · **Forks**: 2,540 · **Open issues**: 469 · **Contributors**: 35
+- **Stars**: 23,025 · **Forks**: 2,540 · **Open issues**: 470 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 2076 · **Open PRs**: 95 · **Closed issues**: 463 · **Open issues**: 6 · **Commits**: 5525
+- **Releases**: 68 · **Merged PRs**: 2079 · **Open PRs**: 90 · **Closed issues**: 464 · **Open issues**: 6 · **Commits**: 5528
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 8 | 248 | 91 | 17 | 0 | 280 |
-| last60d | 2026-10-06 | 13 | 509 | 95 | 75 | 1 | 513 |
-| 90d | 2026-09-06 | 20 | 1402 | 95 | 112 | 5 | 881 |
-| last180d | 2026-06-08 | 60 | 1986 | 95 | 463 | 6 | 1452 |
-| 360d | 2025-12-10 | 68 | 2075 | 95 | 463 | 6 | 4578 |
-| last720d | 2024-12-15 | 68 | 2075 | 95 | 463 | 6 | 5525 |
+| 30d | 2026-11-06 | 8 | 249 | 86 | 18 | 0 | 283 |
+| last60d | 2026-10-07 | 13 | 499 | 90 | 73 | 1 | 516 |
+| 90d | 2026-09-07 | 19 | 1401 | 90 | 110 | 5 | 884 |
+| last180d | 2026-06-09 | 59 | 1985 | 90 | 464 | 6 | 1455 |
+| 360d | 2025-12-11 | 68 | 2078 | 90 | 464 | 6 | 4581 |
+| last720d | 2024-12-16 | 68 | 2078 | 90 | 464 | 6 | 5528 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for prime-agent lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:26:29Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:12:44Z._
