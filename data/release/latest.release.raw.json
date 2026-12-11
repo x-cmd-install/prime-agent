@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1798,
       "digest": "sha256:57bdbe84bc8f0740304b313a134aa7bcf69531af2668fd3cf6c54979e7baa74f",
-      "download_count": 19,
+      "download_count": 26,
       "created_at": "2026-12-09T00:25:04Z",
       "updated_at": "2026-12-09T00:25:04Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.8/latest.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2502,
       "digest": "sha256:d9fc48a32d746a9c60227b435b7dee02b69c17ea4375b37e1648f474de6b0889",
-      "download_count": 1253,
+      "download_count": 1294,
       "created_at": "2026-12-09T00:25:04Z",
       "updated_at": "2026-12-09T00:25:04Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.8/manifest.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 23398447,
       "digest": "sha256:3091c720f4bb32bcc61f501496fb08dc4470b1aaf0e2bffa3dc3016db23d4e58",
-      "download_count": 28,
+      "download_count": 35,
       "created_at": "2026-12-09T00:25:04Z",
       "updated_at": "2026-12-09T00:25:05Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.8/prime-agent-0.10.8-darwin-arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 24564458,
       "digest": "sha256:e056bb9087de7bfcea778fce9aed29c527e9a3d9cfa917356aafa867fc6560c9",
-      "download_count": 19,
+      "download_count": 24,
       "created_at": "2026-12-09T00:25:04Z",
       "updated_at": "2026-12-09T00:25:05Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.8/prime-agent-0.10.8-linux-arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 49425232,
       "digest": "sha256:5bded9ad7cab8019f7e40a9201175c6c265503303d324480d10b2471af6e0766",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-09T00:25:04Z",
       "updated_at": "2026-12-09T00:25:06Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.8/prime-agent-0.10.8-linux-x64.debug.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 24269151,
       "digest": "sha256:4d0ef734295b92b0929178862f549224ef8ad951f87f03fdae69a65ac893da56",
-      "download_count": 1338,
+      "download_count": 1524,
       "created_at": "2026-12-09T00:25:04Z",
       "updated_at": "2026-12-09T00:25:05Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.8/prime-agent-0.10.8-linux-x64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 8058605,
       "digest": "sha256:0c4a20a76ade76a0fc4f0e708286cc14276e06b0c460aa9ff097f4e979fc70ca",
-      "download_count": 38,
+      "download_count": 73,
       "created_at": "2026-12-09T00:25:04Z",
       "updated_at": "2026-12-09T00:25:04Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.8/prime-agent-0.10.8-src.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 23290398,
       "digest": "sha256:5a68ffc79752d1a4dc746487dc50812174b5d0beab314aaa673f5bff3b836c41",
-      "download_count": 34,
+      "download_count": 45,
       "created_at": "2026-12-09T00:25:04Z",
       "updated_at": "2026-12-09T00:25:05Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.8/prime-agent-0.10.8-win32-x64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 2981,
       "digest": "sha256:faf4dac2dbc153018cf471c29bda5da9ed583400902851a77f412b78fdcb9be3",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-09T00:25:04Z",
       "updated_at": "2026-12-09T00:25:04Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.8/sbom-spdx-0.10.8-x86_64-pc-windows-msvc.json"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 911,
       "digest": "sha256:ffc0f79a15e120182802be07dc609125447051d117f194bb5e59d286e766ae03",
-      "download_count": 376,
+      "download_count": 594,
       "created_at": "2026-12-09T00:25:04Z",
       "updated_at": "2026-12-09T00:25:04Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.8/SHA256SUMS"
