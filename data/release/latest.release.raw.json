@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1810,
       "digest": "sha256:9b7307b428fdb2d9c0e2538a5ebc4f59f5d165d053e814d8e054d77a8cfb3d48",
-      "download_count": 15,
+      "download_count": 19,
       "created_at": "2026-12-19T04:44:07Z",
       "updated_at": "2026-12-19T04:44:07Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/latest.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2515,
       "digest": "sha256:a91e62a302fd267a6b7ec95818f00216fa4cbc945f5051b1c43d92cd623f324f",
-      "download_count": 32,
+      "download_count": 51,
       "created_at": "2026-12-19T04:44:07Z",
       "updated_at": "2026-12-19T04:44:07Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/manifest.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 23732632,
       "digest": "sha256:ded8f71d6498a5e7bad968da1db99bf4d7b11447f2104fab5772426fdcd7a0a5",
-      "download_count": 28,
+      "download_count": 58,
       "created_at": "2026-12-19T04:44:07Z",
       "updated_at": "2026-12-19T04:44:09Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/prime-agent-0.10.10-darwin-arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 24729832,
       "digest": "sha256:46b12867414923178c72f5d5f328c2e53648efe40bd09085b356ba7d8e48080d",
-      "download_count": 10,
+      "download_count": 17,
       "created_at": "2026-12-19T04:44:07Z",
       "updated_at": "2026-12-19T04:44:08Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/prime-agent-0.10.10-darwin-x64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 23798806,
       "digest": "sha256:b4e87d833e01f18b890d3d49a8f5a1ba2b69a3ddd5b1591b19b9873a60f85527",
-      "download_count": 25,
+      "download_count": 46,
       "created_at": "2026-12-19T04:44:07Z",
       "updated_at": "2026-12-19T04:44:08Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/prime-agent-0.10.10-linux-arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 49544368,
       "digest": "sha256:55a1806b84be8135ac51bce14d1726f43c147a31e1e86927904603ec85cbb1a1",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-19T04:44:07Z",
       "updated_at": "2026-12-19T04:44:09Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/prime-agent-0.10.10-linux-x64.debug.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 24519944,
       "digest": "sha256:e9296ca88b4a452d2557b43121d9ef13854ea879cf64cb4bd2a92adc73c2a8e2",
-      "download_count": 80,
+      "download_count": 16268,
       "created_at": "2026-12-19T04:44:07Z",
       "updated_at": "2026-12-19T04:44:08Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/prime-agent-0.10.10-linux-x64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 8247657,
       "digest": "sha256:38d46a6152e6cc4b91e6c56a495a092305bf051acce816142670f72fa1bf8e38",
-      "download_count": 15,
+      "download_count": 63,
       "created_at": "2026-12-19T04:44:07Z",
       "updated_at": "2026-12-19T04:44:07Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/prime-agent-0.10.10-src.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 23536595,
       "digest": "sha256:a4402d818c173fe0a1607096e96304c8844c02547cbc3f71e794e34ed353beab",
-      "download_count": 35,
+      "download_count": 53,
       "created_at": "2026-12-19T04:44:07Z",
       "updated_at": "2026-12-19T04:44:08Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/prime-agent-0.10.10-win32-x64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 11086461,
       "digest": "sha256:aba2918bd4ceb7184d4423ecb7d6b6411a318b350dd47c36ccc479ff8d260cbf",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-19T04:44:07Z",
       "updated_at": "2026-12-19T04:44:08Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/prime-agent-0.10.10.tgz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 920,
       "digest": "sha256:2056fe505c60f19cd0417f6070abd4916bc7d249efea9be6ddd9069d5d47c7b5",
-      "download_count": 49,
+      "download_count": 79,
       "created_at": "2026-12-19T04:44:07Z",
       "updated_at": "2026-12-19T04:44:07Z",
       "browser_download_url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/SHA256SUMS"
@@ -654,11 +654,11 @@
   "body": null,
   "reactions": {
     "url": "https://api.github.com/repos/PrimeIntellect-ai/prime-agent/releases/488782667/reactions",
-    "total_count": 2,
+    "total_count": 3,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
-    "hooray": 2,
+    "hooray": 3,
     "confused": 0,
     "heart": 0,
     "rocket": 0,
