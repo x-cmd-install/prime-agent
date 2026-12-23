@@ -31,28 +31,28 @@ Total: **738,874** lines of code across **1605** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `nightly` (2026-12-19)
+- **Latest**: `bots-dogfood-6` (2026-12-19)
 - **Last commit**: 2026-12-21
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 23,273 · **Forks**: 2,549 · **Open issues**: 474 · **Contributors**: 35
+- **Stars**: 23,289 · **Forks**: 2,553 · **Open issues**: 476 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 73 · **Merged PRs**: 2194 · **Open PRs**: 130 · **Closed issues**: 468 · **Open issues**: 6 · **Commits**: 5643
+- **Releases**: 74 · **Merged PRs**: 2194 · **Open PRs**: 141 · **Closed issues**: 470 · **Open issues**: 6 · **Commits**: 5643
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 10 | 244 | 126 | 12 | 0 | 200 |
-| last60d | 2026-10-23 | 14 | 428 | 128 | 38 | 0 | 446 |
-| 90d | 2026-09-23 | 22 | 1178 | 130 | 98 | 5 | 777 |
-| last180d | 2026-06-25 | 52 | 1972 | 130 | 468 | 6 | 1434 |
-| 360d | 2025-12-27 | 73 | 2192 | 130 | 468 | 6 | 4091 |
-| last720d | 2025-01-01 | 73 | 2192 | 130 | 468 | 6 | 5643 |
+| 30d | 2026-11-23 | 11 | 211 | 126 | 13 | 0 | 200 |
+| last60d | 2026-10-24 | 15 | 425 | 139 | 38 | 0 | 446 |
+| 90d | 2026-09-24 | 23 | 1129 | 141 | 99 | 5 | 777 |
+| last180d | 2026-06-26 | 52 | 1966 | 141 | 470 | 6 | 1434 |
+| 360d | 2025-12-28 | 74 | 2192 | 141 | 470 | 6 | 4091 |
+| last720d | 2025-01-02 | 74 | 2192 | 141 | 470 | 6 | 5643 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for prime-agent lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:31:30Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:47:59Z._
