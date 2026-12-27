@@ -37,22 +37,22 @@ Total: **741,026** lines of code across **1609** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 23,320 · **Forks**: 2,556 · **Open issues**: 477 · **Contributors**: 36
+- **Stars**: 23,326 · **Forks**: 2,556 · **Open issues**: 478 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 2196 · **Open PRs**: 157 · **Closed issues**: 471 · **Open issues**: 6 · **Commits**: 5645
+- **Releases**: 74 · **Merged PRs**: 2196 · **Open PRs**: 160 · **Closed issues**: 472 · **Open issues**: 6 · **Commits**: 5645
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 11 | 185 | 113 | 12 | 0 | 202 |
-| last60d | 2026-10-27 | 15 | 403 | 154 | 35 | 0 | 448 |
-| 90d | 2026-09-27 | 22 | 922 | 157 | 100 | 5 | 779 |
-| last180d | 2026-06-29 | 52 | 1963 | 157 | 471 | 6 | 1436 |
-| 360d | 2025-12-31 | 74 | 2194 | 157 | 471 | 6 | 4093 |
-| last720d | 2025-01-05 | 74 | 2194 | 157 | 471 | 6 | 5645 |
+| 30d | 2026-11-27 | 11 | 181 | 113 | 13 | 0 | 202 |
+| last60d | 2026-10-28 | 15 | 401 | 157 | 34 | 0 | 448 |
+| 90d | 2026-09-28 | 22 | 872 | 160 | 100 | 5 | 779 |
+| last180d | 2026-06-30 | 52 | 1951 | 160 | 472 | 6 | 1436 |
+| 360d | 2026-01-01 | 74 | 2194 | 160 | 472 | 6 | 4093 |
+| last720d | 2025-01-06 | 74 | 2194 | 160 | 472 | 6 | 5645 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for prime-agent lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:37:56Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:28:47Z._
